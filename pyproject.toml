@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "free-whisper"
-version = "0.1.0"
+version = "0.1.1"
 description = "Free speech-to-text router: one OpenAI-compatible transcription API over Groq's free Whisper tier (480 h/month across two models), Deepgram and AssemblyAI signup credits (~900 one-time hours), and unlimited local Whisper (faster-whisper)."
 readme = "README.md"
 license = { text = "Apache-2.0" }

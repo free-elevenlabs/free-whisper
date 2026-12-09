@@ -2,7 +2,7 @@
 
 All user-visible changes to free-whisper are recorded here, newest first.
 
-## Unreleased
+## 0.1.1 — 2026-12-09
 
 - Fix: the `local` extra now pins `av>=12,<19`. PyAV 19 removed the
   `metadata_errors` keyword that faster-whisper's audio decode passes
