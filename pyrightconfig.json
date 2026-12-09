@@ -1,0 +1,1 @@
+{"include":["src","tests"],"pythonVersion":"3.10","reportMissingTypeStubs":false,"strict":["src"],"typeCheckingMode":"basic"}
