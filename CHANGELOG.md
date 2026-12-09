@@ -2,6 +2,15 @@
 
 All user-visible changes to free-whisper are recorded here, newest first.
 
+## Unreleased
+
+- Fix: the `local` extra now pins `av>=12,<19`. PyAV 19 removed the
+  `metadata_errors` keyword that faster-whisper's audio decode passes
+  to `av.open`, which made every local transcription fail with a
+  `TypeError` on a fresh install. Verified end-to-end on the demo
+  clip (`examples/demo-speech.mp3`, local `base` model); the real
+  transcript and SRT ship in `examples/`.
+
 ## 0.1.0 — 2026-12-09
 
 Initial release.

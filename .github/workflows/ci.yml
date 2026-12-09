@@ -29,6 +29,10 @@ jobs:
           uv run free-whisper version
           uv run free-whisper models | head -5
           uv run free-whisper status
+      - name: Local extra decode smoke (av compatibility)
+        run: |
+          uv sync --python ${{ matrix.python-version }} --extra local
+          uv run pytest -q tests/regressions/test_004_local_decode_av_compat.py
 
   package:
     runs-on: ubuntu-latest
