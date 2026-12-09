@@ -41,9 +41,13 @@ def _silent_wav(seconds: float = 0.25, rate: int = 16000) -> bytes:
 
 
 def test_decode_audio_accepts_installed_av() -> None:
-    # Dynamic import: pyright runs in CI before the local extra is
-    # installed, so a static import would not resolve there.
-    audio_module = importlib.import_module("faster_whisper.audio")
+    # Dynamic imports: pyright runs in CI before the local extra is
+    # installed, so a static import would not resolve there. The
+    # submodule is loaded relative to the top-level package (the
+    # pattern src uses) because a dotted import_module string is
+    # flagged as unresolvable when the extra is absent.
+    faster_whisper = importlib.import_module("faster_whisper")
+    audio_module = importlib.import_module(".audio", package=faster_whisper.__name__)
 
     audio = audio_module.decode_audio(io.BytesIO(_silent_wav()), sampling_rate=16000)
     assert len(audio) > 0
