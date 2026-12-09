@@ -140,6 +140,10 @@ free-whisper mcp
 Tools: `transcribe` (base64 audio → text + segments + optional SRT/VTT),
 `list_models`, `quota_status`.
 
+[![free-elevenlabs/free-whisper MCP server](https://glama.ai/mcp/servers/free-elevenlabs/free-whisper/badges/score.svg)](https://glama.ai/mcp/servers/free-elevenlabs/free-whisper)
+
+Browse this server's tools and quality score on its [Glama listing](https://glama.ai/mcp/servers/free-elevenlabs/free-whisper), or test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
 ## 🖥️ CLI
 
 ```bash
