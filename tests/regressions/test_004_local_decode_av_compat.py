@@ -18,6 +18,7 @@ installs the extra for this file.
 
 from __future__ import annotations
 
+import importlib
 import io
 import struct
 import wave
@@ -40,7 +41,9 @@ def _silent_wav(seconds: float = 0.25, rate: int = 16000) -> bytes:
 
 
 def test_decode_audio_accepts_installed_av() -> None:
-    from faster_whisper.audio import decode_audio
+    # Dynamic import: pyright runs in CI before the local extra is
+    # installed, so a static import would not resolve there.
+    audio_module = importlib.import_module("faster_whisper.audio")
 
-    audio = decode_audio(io.BytesIO(_silent_wav()), sampling_rate=16000)
+    audio = audio_module.decode_audio(io.BytesIO(_silent_wav()), sampling_rate=16000)
     assert len(audio) > 0
