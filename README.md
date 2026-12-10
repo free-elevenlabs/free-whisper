@@ -9,6 +9,8 @@
 plus **unlimited local Whisper** that needs no key at all — with a hard
 stop that never lets a provider bill you.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-free-elevenlabs-free-whisper-9185e921/badge.svg)](https://www.tensorblock.co/mcp/servers/github-free-elevenlabs-free-whisper-9185e921)
+
 [![CI](https://github.com/free-elevenlabs/free-whisper/actions/workflows/ci.yml/badge.svg)](https://github.com/free-elevenlabs/free-whisper/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org)
